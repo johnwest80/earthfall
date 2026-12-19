@@ -6,7 +6,7 @@ Lead your armored squad through a ruined city overrun by 9-foot laser-firing rob
 
 **Play:** https://johnwest80.github.io/earthfall/
 
-Needs a keyboard and mouse.
+Plays with a keyboard and mouse, or with touch controls on a phone held sideways.
 
 ## Controls
 
@@ -24,3 +24,7 @@ Needs a keyboard and mouse.
 | 1 and 2 | M4 Carbine or M249 machine gun |
 | G | Throw a grenade |
 | Esc | Pause |
+
+## Touch controls
+
+Drag on the left side of the screen to move or drive, and swipe on the right side to look. You can also drag on Fire while shooting. The other buttons handle aiming, jumping, ducking, reloading, grenades, swapping guns and pausing. Use gets you in and out of vehicles and helps downed soldiers. In a helicopter, Jump and Duck become Up and Down.
