@@ -1,12 +1,21 @@
 # Earthfall: Last Evac
 
-A first-person shooter that runs in the browser, built with three.js in chunky low-poly 3D.
+A first-person shooter that runs in the browser, built with three.js in stylized low-poly 3D.
 
-Lead your armored squad through a ruined city overrun by 9-foot laser-firing robots and get six Army soldiers onto the evac ship. Drive M1 Abrams tanks and Humvees, and fly Black Hawk and Apache helicopters.
+Fight street by street through a city overrun by 9-foot laser-firing robots and flying drones. Destroy the shield generator in each street to drop the shield wall and move your squad forward, then take down the Colossus guarding the evac ship and get six Army soldiers aboard.
 
 **Play:** https://johnwest80.github.io/earthfall/
 
 Plays with a keyboard and mouse, or with touch controls on a phone held sideways.
+
+## Features
+
+- Seven zigzag city streets, each blocked by a red shield wall until you destroy its generator
+- Grunt robots, heavy robots, flying drones that hunt aircraft, and the Colossus boss
+- Drivable M1 Abrams tanks and Humvees, flyable Black Hawk and Apache helicopters
+- Weapons to pick up: M1014 shotgun, M107 sniper, Carl Gustaf launcher, and the Robot Beam Rifle that heavy robots drop
+- Climbable container stacks and bunkers
+- Minimap, enemy markers, music, missions that get harder, and a high-score board
 
 ## Controls
 
@@ -14,17 +23,17 @@ Plays with a keyboard and mouse, or with touch controls on a phone held sideways
 | --- | --- |
 | Mouse | Look and aim |
 | Left click | Shoot |
-| Right click | Aim down sights, or second weapon in a vehicle |
+| Right click | Aim down sights or scope, or second weapon in a vehicle |
 | W A S D | Move or drive |
 | Space | Jump, or climb in a helicopter |
 | C or Ctrl | Duck, or descend in a helicopter |
 | Shift | Sprint |
-| E | Get in or out of a vehicle, help a downed soldier |
+| E | Vehicles, weapons on the ground, downed soldiers |
 | R | Reload |
-| 1 and 2 | M4 Carbine or M249 machine gun |
+| Q | Switch between your two guns |
 | G | Throw a grenade |
 | Esc | Pause |
 
 ## Touch controls
 
-Drag on the left side of the screen to move or drive, and swipe on the right side to look. You can also drag on Fire while shooting. The other buttons handle aiming, jumping, ducking, reloading, grenades, swapping guns and pausing. Use gets you in and out of vehicles and helps downed soldiers. In a helicopter, Jump and Duck become Up and Down.
+Drag on the left side of the screen to move or drive, and swipe on the right side to look. You can also drag on Fire while shooting. Use gets you into vehicles, picks up weapons and helps downed soldiers. Swap switches guns. In a helicopter, Jump and Duck become Up and Down.
