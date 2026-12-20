@@ -1,6 +1,6 @@
 # Earthfall: Last Evac
 
-A first-person shooter that runs in the browser, built with three.js in stylized low-poly 3D.
+A first-person shooter that runs in the browser, built with three.js 0.187 in stylized 3D, with bloom glow, film-style tone mapping and sky reflections.
 
 Fight street by street through a city overrun by 9-foot laser-firing robots and flying drones. Destroy the shield generator in each street to drop the shield wall and move your squad forward, then take down the Colossus guarding the evac ship and get six Army soldiers aboard.
 
@@ -16,6 +16,7 @@ Plays with a keyboard and mouse, or with touch controls on a phone held sideways
 - Weapons to pick up: M1014 shotgun, M107 sniper, Carl Gustaf launcher, and the Robot Beam Rifle that heavy robots drop
 - Climbable container stacks and bunkers
 - Minimap, enemy markers, music, missions that get harder, and a high-score board
+- Graphics setting in Settings: High (glow, shadows, reflections) or Low (faster on older devices and phones)
 
 ## Controls
 
