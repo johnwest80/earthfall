@@ -12,10 +12,13 @@ Plays with a keyboard and mouse, or with touch controls on a phone held sideways
 
 - Seven zigzag city streets, each blocked by a red shield wall until you destroy its generator
 - Grunt robots, heavy robots, flying drones that hunt aircraft, and the Colossus boss
+- Recharging player shield, melee lunge, and heavy robots with energy shields you have to pop first
+- Robots that dodge and throw grenades to flush you out of cover
 - Drivable M1 Abrams tanks and Humvees, flyable Black Hawk and Apache helicopters
 - Weapons to pick up: M1014 shotgun, M107 sniper, Carl Gustaf launcher, and the Robot Beam Rifle that heavy robots drop
 - Climbable container stacks and bunkers
-- Minimap, enemy markers, music, missions that get harder, and a high-score board
+- All models, textures, sound effects and the original score are generated in code
+- Minimap, enemy markers, music that changes with the fighting, missions that get harder, and a high-score board
 - Graphics setting in Settings: High (glow, shadows, reflections) or Low (faster on older devices and phones)
 
 ## Controls
@@ -33,6 +36,7 @@ Plays with a keyboard and mouse, or with touch controls on a phone held sideways
 | R | Reload |
 | Q | Switch between your two guns |
 | G | Throw a grenade |
+| F | Melee |
 | Esc | Pause |
 
 ## Touch controls
